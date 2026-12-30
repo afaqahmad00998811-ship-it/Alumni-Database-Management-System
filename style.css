@@ -1,0 +1,172 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #26324b;
+    line-height: 1.6;
+}
+
+/* HEADINGS */
+
+h1, h2, h3 {
+    color: #263b80;
+    margin-bottom: 15px;
+}
+
+/* LINKS AND BUTTONS */
+
+a {
+    color: #4059a8;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #17295f;
+}
+
+button,
+.btn {
+    background: #344c9b;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+button:hover,
+.btn:hover {
+    background: #202f70;
+    color: white;
+}
+
+/* FORMS */
+
+.form-container {
+    max-width: 650px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccd2e0;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #8296df;
+    border-color: #4059a8;
+}
+
+/* TABLES */
+
+.table-container {
+    width: 95%;
+    margin: 30px auto;
+    overflow-x: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e1e5ee;
+    text-align: left;
+}
+
+th {
+    background: #263b80;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f6f7fb;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #263b80;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #68738a;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .form-container {
+        width: 95%;
+        margin: 20px auto;
+        padding: 18px;
+    }
+
+    .table-container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+}
